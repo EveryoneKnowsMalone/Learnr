@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Detail - Forex E-Learning</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html"><h1>📈 Forex Learnr</h1></a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <span id="userMenu" class="user-menu" style="display: none;">
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    <a href="#" id="logoutBtn" class="nav-link">Logout</a>
+                </span>
+                <span id="adminMenu" class="admin-menu" style="display: none;">
+                    <a href="admin.html" class="nav-link">Admin</a>
+                </span>
+                <span id="authMenu">
+                    <a href="login.html" class="nav-link">Login</a>
+                    <a href="register.html" class="nav-link btn-primary">Sign Up</a>
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Course Detail Section -->
+    <section class="course-detail">
+        <div class="container">
+            <div id="loadingMessage" class="loading">Loading course...</div>
+            <div id="errorMessage" class="error-message" style="display: none;"></div>
+            
+            <!-- Course Header -->
+            <div id="courseHeader" class="course-header" style="display: none;">
+                <h1 id="courseTitle"></h1>
+                <p id="courseDescription"></p>
+                <div id="courseActions"></div>
+            </div>
+
+            <!-- Video Section (shown when lesson is selected) -->
+            <div id="videoSection" class="video-section" style="display: none;">
+                <div class="video-container">
+                    <div class="video-wrapper" id="videoWrapper">
+                        <!-- Video iframe will be inserted here -->
+                    </div>
+                    <div class="video-info">
+                        <h2 id="videoTitle"></h2>
+                        <p id="videoDescription"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lessons List -->
+            <div id="lessonsList" class="lessons-list" style="display: none;">
+                <h2 style="margin-bottom: 1.5rem;">Course Lessons</h2>
+                <div id="lessonsContainer">
+                    <!-- Lessons will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Forex Learnr. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/course-detail.js"></script>
+</body>
+</html>
+
