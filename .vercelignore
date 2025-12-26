@@ -1,0 +1,18 @@
+# Files to ignore when deploying to Vercel
+node_modules
+.env
+.env.local
+.git
+.gitignore
+*.log
+test-connection.js
+create-admin.js
+TROUBLESHOOTING.md
+QUICK_FIX.md
+QUICK_START.md
+CREATE_ADMIN.md
+DEPLOY_VERCEL.md
+COMPLETE_SETUP.md
+FRONTEND_GUIDE.md
+API_DOCUMENTATION.md
+

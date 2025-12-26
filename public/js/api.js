@@ -6,7 +6,10 @@
  */
 
 // Base URL for the API
-const API_BASE_URL = 'http://localhost:5000/api';
+// Automatically uses the same origin (works for both localhost and production)
+// In development: http://localhost:5000/api
+// In production: https://your-app.vercel.app/api
+const API_BASE_URL = (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:5000') + '/api';
 
 /**
  * Make an API request with automatic cookie handling

@@ -112,9 +112,16 @@ app.use((err, req, res, next) => {
 // START SERVER
 // ============================================
 
-// Start listening on the specified port
-app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
-  console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
-});
+// Only start the server if not in Vercel (serverless) environment
+// Vercel will handle the server, so we just export the app
+if (process.env.VERCEL !== '1') {
+  // Start listening on the specified port
+  app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT}`);
+    console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
+  });
+}
+
+// Export the app for Vercel serverless functions
+module.exports = app;
 
